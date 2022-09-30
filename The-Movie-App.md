@@ -1,1 +1,33 @@
-# Welcome to the the-movie wiki!!!
+# Welcome to the The Movie Wiki
+## Um pouco sobre a Arquitetura Desenvolvida:
+![ARQUITETURA-THE-MOVIE](https://user-images.githubusercontent.com/80295127/193165222-345c713b-5f9d-407d-9e9c-2f1412cbac97.png)
+- **Módulo View:**
+  - É a camada onde ficam os componentes de UI da aplicação, como:
+    - Activities, Fragments, Dialogs, ViewModels, etc...
+- **Módulo Domain:**
+  - É onde fica a regra de negócio da aplicação.
+  - Nesta camada ficam:
+    - As Models principais.
+    - Casos de Uso e suas implementações.
+    - Respository Interface, que é implementada na camada Data.
+- **Módulo Data:**
+  - É a camada responsável por decidir se os dados vão ser buscados/levados para Local ou Remote.
+  - Nesta camada ficam: 
+    - Repository Implementação, que é a implementação da interface localizada na Domain.
+    - Data Store interface.
+    - Data Store Implementação, que basicamente é a implementação que decide qual Data Source buscar/levar os dados.
+      - Decide entre Data Source Remote, Local e de Filmes ou Séries.
+    - Data Source interface.
+- **Módulo Cache:**
+  - É a camada local da aplicação, onde está localizada a persistência de dados interna com Room.
+  - É nesta camada onde são salvos os favoritos.
+- **Módulo Remote:**
+  - É nesta camada onde está a fonte de dados da API <a href="https://www.themoviedb.org/documentation/api">The Movie Database</a>.
+  - Aqui está toda a configuração de network da aplicação.
+  - Aqui está toda a implementação da API referente aos Filmes, Séries, Traduções, Vídeos, Gêneros e etc...
+- **Informações gerais:**
+  - Cada camada possui os seus respectivos Models.
+  - Cada camada possui os seus respectivos Mappers, com exceção da Domain.
+    - A Domain possui somente a regra de negócio da aplicação.
+    - São as camadas View e Data que são responsáveis em transformar os dados para o tipo esperado na Domain.
+  - Cada camada é responsável por unir os seus Módulos Koin, e a camada View é responsável por unir todas na Application.
