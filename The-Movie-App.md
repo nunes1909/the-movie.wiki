@@ -1,5 +1,5 @@
 # Um pouco sobre a Arquitetura:
-![ARQUITETURA-THE-MOVIE](https://user-images.githubusercontent.com/80295127/193165222-345c713b-5f9d-407d-9e9c-2f1412cbac97.png)
+![ARQUITETURA-THE-MOVIE](https://user-images.githubusercontent.com/80295127/193169741-18b9e43e-00c4-4e64-8c07-1527cf4485fc.png)
 - **Módulo View:**
   - É a camada onde ficam os componentes de UI da aplicação, como:
     - Activities, Fragments, Dialogs, ViewModels, etc...
