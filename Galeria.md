@@ -1,4 +1,3 @@
-# Animações:
 ### Imagem de Login:
 <img width=300px src="https://user-images.githubusercontent.com/80295127/204944279-3fa5ef5c-f748-467c-bf65-463fc9e7225e.png"/><br>
 ### Imagem de Login Google:
