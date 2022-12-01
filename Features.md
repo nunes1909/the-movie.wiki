@@ -38,9 +38,6 @@
       - Em alguns casos a Descrição é muito grande e por isso ela é limitada na feature de Detalhes.
   - Nessa feature é exibida uma lista com Filmes ou Séries semelhantes ao Movie que está aberto.
   - Nessa feature existe um Checkbox que ao marcar o Movie é salvo nos favoritos, e ao desmarcar o Movie é removido.
-- **Feature de Splash:**
-  - Nessa feature é apresentado um Splash Screen com o logo da Aplicação em conjunto com uma animação de Fade-in e out.
-  - Ela foi configurada para ser exibida toda vez que o App for aberto.
 - **Feature Navegação:**
   - Esta não é exatamente uma feature, mas sim dois componentes:
     - Bottom Navigation e NavGraph, que são os responsáveis por toda a nevagação do App.
