@@ -1,5 +1,6 @@
 # Um pouco sobre a Arquitetura:
-![ARQUITETURA-THE-MOVIE](https://user-images.githubusercontent.com/80295127/193169741-18b9e43e-00c4-4e64-8c07-1527cf4485fc.png)
+![The Movie Arch](https://user-images.githubusercontent.com/80295127/204941935-6a3502cd-8813-41b7-b266-c026ae60e3ea.jpg)
+
 - **Módulo View:**
   - É a camada onde ficam os componentes de UI da aplicação, como:
     - Activities, Fragments, Dialogs, ViewModels, etc...
@@ -17,13 +18,11 @@
     - Data Store Implementação, que basicamente é a implementação que decide qual Data Source buscar/levar os dados.
       - Decide entre Data Source Remote, Local e de Filmes ou Séries.
     - Data Source interface.
-- **Módulo Cache:**
-  - É a camada local da aplicação, onde está localizada a persistência de dados interna com Room.
-  - É nesta camada onde são salvos os favoritos.
 - **Módulo Remote:**
   - É nesta camada onde está a fonte de dados da API <a href="https://www.themoviedb.org/documentation/api">The Movie Database</a>.
   - Aqui está toda a configuração de network da aplicação.
   - Aqui está toda a implementação da API referente aos Filmes, Séries, Traduções, Vídeos, Gêneros e etc...
+  - Aqui está toda a implementação do Firebase Authentication e Cloud Firestore.
 - **Informações gerais:**
   - Cada camada possui os seus respectivos Models.
   - Cada camada possui os seus respectivos Mappers, com exceção da Domain.
