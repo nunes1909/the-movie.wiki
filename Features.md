@@ -1,18 +1,28 @@
 # Um pouco sobre as Features:
+- **Feature de Login.**
+  - Nesta feature é possível realizar logins na aplicação tanto por e-mail e senha quanto pela conta google.
+  - Também é possível navegar para a tela de Cadastro e realizar um cadastro com e-mail e senha.
+  - Nesta feature existem regras e validações na autenticação.
+- **Feature de Cadastro.**
+  - Nesta feature é possível cadastrar usuários com e-mail e senha.
+  - Nesta feature existem regras e validações no cadastro de usuários.
 - **Feature de Filmes.**
-   - Nesta feature é exibida uma listagem dos filmes mais populares no momento.
-     - Cada item dessa lista possui a ação de ir para a feature de Detalhes.
-   - Nesta feature é exibido um Filme principal.
-     - O filme principal possui três botões de ação:
-       - Salvar/Remover dos favoritos.
-       - Abrir Trailer.
-       - Abrir os Detalhes.
+  - Nesta feature é exibida uma listagem dos filmes mais populares no momento.
+    - Cada item dessa lista possui a ação de ir para a feature de Detalhes.
+  - Nesta feature é exibido um Filme principal.
+    - O filme principal possui três botões de ação:
+      - Salvar/Remover dos favoritos.
+      - Abrir Trailer.
+      - Abrir os Detalhes.
 - **Feature de Séries.**
-   - Exatamente a mesma coisa que a feature de Filmes, com a exceção de que os movies são Séries.
+  - Exatamente a mesma coisa que a feature de Filmes, com a exceção de que os movies são Séries.
 - **Feature de Pesquisa.**
   - Nesta feature é feita uma pesquisa por qual quer Filme.
   - Os itens apresentados na listagem possuem a ação de ir para a feature de Detalhes.
   - Nesta feature não é possível buscar por Séries, pois o endpoint de Multi Search da API estava com defeito durante o desenvolvimento do App.
+- **Feature de Conta.**
+  - Nesta feature é exibido na parte superior da tela o e-mail do usuário atual logado.
+  - Nesta feature existem botões de Sair e de navegar para a tela de Favoritos.
 - **Feature de Favoritos.**
   - Nesta feature é exibida uma listagem dos Filmes e Séries salvos como favoritos.
   - A listagem desta feature possui animação com ItemTouchHelper para remover itens.
@@ -20,12 +30,12 @@
   - Nesta feature também é possível pesquisar pelos Filmes e Séries salvos.
 - **Feature de Detalhes:**
   - Nesta feature é exibido o Banner principal do filmes.
-     - Neste Banner é possível clicar para abrir o Trailer do Movie.
+    - Neste Banner é possível clicar para abrir o Trailer do Movie.
   - É exibida a imagem em Cartaz do Movie.
   - São exibidos Título, Descrição, Nota e Gêneros.
-     - Existe uma ação de clique na Descrição em que é aberto um Dialog.
-        - Neste Dialog é possível ver o Banner, o título e a Descrição completa.
-        - Em alguns casos a Descrição é muito grande e por isso ela é limitada na feature de Detalhes.
+    - Existe uma ação de clique na Descrição em que é aberto um Dialog.
+      - Neste Dialog é possível ver o Banner, o título e a Descrição completa.
+      - Em alguns casos a Descrição é muito grande e por isso ela é limitada na feature de Detalhes.
   - Nessa feature é exibida uma lista com Filmes ou Séries semelhantes ao Movie que está aberto.
   - Nessa feature existe um Checkbox que ao marcar o Movie é salvo nos favoritos, e ao desmarcar o Movie é removido.
 - **Feature de Splash:**
